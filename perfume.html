@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="تفاصيل العطر والتواصل لطلبه عبر WhatsApp.">
+  <title>تفاصيل العطر — Zaki Parfum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+  <script src="perfume-page.js" defer></script>
+</head>
+<body data-title-key="productDetails">
+  <div class="announcement" data-i18n="announcement">تفاصيل عطرك تبدأ من هنا — يسعدنا تواصلك</div>
+  <header class="site-header">
+    <a class="brand-mark" href="index.html" aria-label="Zaki Parfum"><img class="brand-logo" src="assets/zaki-parfum-logo.png" alt="Zaki Parfum"></a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="index.html" data-i18n="navHome">الرئيسية</a><a href="products.html" data-i18n="navPerfumes">العطور</a>
+      <a href="index.html#brands" data-i18n="navBrands">الماركات</a><a href="index.html#about" data-i18n="navAbout">من نحن</a>
+      <a href="contact.html" data-i18n="navContact">اتصل بنا</a>
+    </nav>
+    <div class="header-actions"><button class="language-switch" type="button" aria-label="Change language">FR</button><a class="header-whatsapp" href="https://wa.me/212781819066" target="_blank" rel="noreferrer"><span data-i18n="whatsapp">تواصل معنا</span><span aria-hidden="true">↗</span></a></div>
+  </header>
+
+  <main class="detail-page section-shell">
+    <a class="back-link" href="products.html"><span aria-hidden="true">←</span><span data-i18n="backToProducts">العودة إلى العطور</span></a>
+    <p class="detail-not-found" id="detail-not-found" data-i18n="detailMissing" hidden></p>
+    <article class="detail-layout" id="perfume-details">
+      <div class="detail-photo"><img id="detail-image" src="" alt=""></div>
+      <div class="detail-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="productDetails">تفاصيل العطر</span></span>
+        <span class="detail-reference"><span data-i18n="productCode">رمز العطر</span> <b id="detail-code"></b></span>
+        <p class="detail-inspiration"><span data-i18n="inspirationLabel">الإلهام</span>: <strong id="detail-brand"></strong></p>
+        <h1 id="detail-name"></h1>
+        <p class="detail-description" id="detail-description"></p>
+        <div class="detail-facts">
+          <div class="detail-fact"><span data-i18n="notesLabel">النوتات العطرية</span><strong id="detail-notes"></strong></div>
+          <div class="detail-fact"><span data-i18n="sizeLabel">الحجم</span><strong id="detail-size"></strong></div>
+          <div class="detail-fact"><span data-i18n="availabilityLabel">السعر والتوفر</span><strong data-i18n="availabilityText">عند الاستفسار عبر WhatsApp</strong></div>
+        </div>
+        <a class="button button-gold detail-order" id="detail-order" href="#" target="_blank" rel="noreferrer"><span data-i18n="orderNow">اطلب الآن عبر WhatsApp</span><span aria-hidden="true">↗</span></a>
+        <p class="detail-disclaimer" data-i18n="illustrativePhoto">الصورة توضيحية، ويتم تأكيد السعر والتوفر عبر WhatsApp.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand-mark footer-brand" href="index.html"><img class="brand-logo" src="assets/zaki-parfum-logo.png" alt="Zaki Parfum"></a>
+    <p data-i18n="footerNote">عطور مختارة، وتواصل يقرّب المسافة.</p>
+    <nav class="footer-nav" aria-label="روابط سريعة"><a href="products.html" data-i18n="navPerfumes">العطور</a><a href="contact.html" data-i18n="navContact">اتصل بنا</a></nav>
+    <span class="copyright">© <span id="year"></span> <span data-i18n="brand">ZAKI PARFUM</span>. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e8">
+  <meta name="description" content="اكتشفوا عالماً من العطور المختارة وتواصلوا معنا مباشرة للاستفسار.">
+  <title>Zaki Parfum — اكتشف عطرك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body data-title-key="homeTitle">
+  <div class="announcement" data-i18n="announcement">تفاصيل عطرك تبدأ من هنا — يسعدنا تواصلك</div>
+  <header class="site-header">
+    <a class="brand-mark" href="#home" aria-label="Zaki Parfum">
+      <img class="brand-logo" src="assets/zaki-parfum-logo.png" alt="Zaki Parfum">
+    </a>
+    <button class="menu-toggle" type="button" aria-label="فتح القائمة" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <a href="index.html" data-i18n="navHome">الرئيسية</a>
+      <a href="products.html" data-i18n="navPerfumes">العطور</a>
+      <a href="index.html#brands" data-i18n="navBrands">الماركات</a>
+      <a href="index.html#about" data-i18n="navAbout">من نحن</a>
+      <a href="contact.html" data-i18n="navContact">اتصل بنا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-switch" type="button" aria-label="Change language">FR</button>
+      <a class="header-whatsapp" href="https://wa.me/212781819066" target="_blank" rel="noreferrer">
+        <span data-i18n="whatsapp">تواصل معنا</span><span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">عطر يترك أثراً</span></span>
+        <h1 data-i18n="heroTitle">لكل حضورٍ<br><em>حكاية عطر.</em></h1>
+        <p data-i18n="heroText">اكتشفوا مجموعة مختارة من الروائح، وتعرّفوا على تفاصيل كل عطر قبل التواصل معنا.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="products.html"><span data-i18n="discover">اكتشف المجموعة</span><span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about"><span data-i18n="ourStory">قصتنا</span><span aria-hidden="true">↓</span></a>
+        </div>
+        <form class="hero-search" id="hero-search-form">
+          <label class="hero-search-field" for="perfume-search">
+            <span aria-hidden="true">⌕</span>
+            <input id="perfume-search" type="search" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث عن عطر أو ماركة" autocomplete="off">
+          </label>
+          <button class="hero-search-button" type="submit"><span data-i18n="searchAction">ابحث</span><span aria-hidden="true">↗</span></button>
+        </form>
+        <div class="quick-filters" aria-label="تصفّح سريع">
+          <span data-i18n="quickBrandsLabel">إلهامات من الكتالوغ</span>
+          <button type="button" data-brand-filter="acquaDiParma" aria-pressed="false">Acqua di Parma</button>
+          <button type="button" data-brand-filter="alHaramain" aria-pressed="false">Al Haramain</button>
+          <button type="button" data-brand-filter="alRehab" aria-pressed="false">Al Rehab</button>
+          <button type="button" data-brand-filter="amouage" aria-pressed="false">Amouage</button>
+        </div>
+        <div class="hero-note">
+          <span class="note-stars" aria-hidden="true">✳</span>
+          <span data-i18n="heroNote">اختيارات تلائم لحظاتك</span>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image" role="img" aria-label="زجاجة عطر على خلفية دافئة"></div>
+        <div class="hero-image-shade"></div>
+        <div class="hero-caption"><span>01 / 04</span><span data-i18n="heroCaption">فنّ التفاصيل</span></div>
+        <div class="hero-stamp"><span>ZP</span><strong>ZAKI</strong><span>PARFUM</span></div>
+      </div>
+      <a class="scroll-cue" href="#collection"><span data-i18n="scroll">اكتشف المزيد</span><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="collection section-shell" id="collection">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="collectionEyebrow">اختياراتنا</span></span>
+          <h2 data-i18n="collectionTitle">اعثر على <em>عطرك.</em></h2>
+        </div>
+        <p data-i18n="collectionText">تصفّح العطور حسب الرائحة أو الماركة، وافتح التفاصيل لتسألنا مباشرة.</p>
+        <a class="section-more" href="products.html"><span data-i18n="allPerfumes">عرض جميع العطور</span><span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="collection-tools">
+        <label class="select-wrap">
+          <span data-i18n="categoryLabel">الفئة</span>
+          <select id="category-filter" aria-label="تصفية حسب الفئة"></select>
+        </label>
+        <label class="select-wrap">
+          <span data-i18n="brandLabel">الماركة</span>
+          <select id="brand-filter" aria-label="تصفية حسب الماركة"></select>
+        </label>
+        <button class="favorites-filter" type="button" aria-pressed="false"><span aria-hidden="true">♡</span><span data-i18n="favoritesOnly">المفضلة</span></button>
+      </div>
+      <div class="results-line"><span id="results-count"></span><span data-i18n="sampleNotice">الأسماء والأكواد من الكتالوغ؛ الصور توضيحية</span></div>
+      <div class="perfume-grid" id="perfume-grid"></div>
+      <p class="empty-state" id="empty-state" hidden data-i18n="emptyState">لا توجد نتائج مطابقة. جرّب تغيير البحث أو الفلاتر.</p>
+    </section>
+
+    <section class="brands-section" id="brands">
+      <div class="section-shell">
+        <div class="brands-heading">
+          <div>
+            <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="brandsEyebrow">تشكيلة متنوعة</span></span>
+            <h2 data-i18n="brandsTitle">إلهامات <em>من الكتالوغ.</em></h2>
+          </div>
+          <p data-i18n="brandsText">أسماء الماركات هنا كما وردت في قسم الإلهامات من الكتالوغ الرجالي.</p>
+        </div>
+        <div class="brand-list" id="brand-list"></div>
+      </div>
+    </section>
+
+    <section class="about-section section-shell" id="about">
+      <div class="about-visual">
+        <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=1100&q=85" alt="عطر بتصميم أنيق على خلفية هادئة" loading="lazy">
+        <span class="image-index">EST. / YOUR STORY</span>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="aboutEyebrow">عن المشروع</span></span>
+        <h2 data-i18n="aboutTitle">العطر ليس تفصيلاً،<br><em>بل إحساس.</em></h2>
+        <p data-i18n="aboutText">مساحة لاكتشاف العطور والتعرّف على روائحها وماركاتها. نعرض لكم تفاصيل كل اختيار، ونبقى قريبين منكم للإجابة عن استفساراتكم مباشرة.</p>
+        <a class="text-link about-link" href="contact.html"><span data-i18n="talkToUs">لنتحدث معاً</span><span aria-hidden="true">↗</span></a>
+        <div class="about-seal"><span>✳</span><small data-i18n="aboutSeal">روائح<br>وقصص</small></div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="section-shell feature-grid">
+        <article class="feature-item"><span class="feature-number">01</span><span class="feature-icon" aria-hidden="true">✳</span><h3 data-i18n="featureQuality">جودة المنتجات</h3><p data-i18n="featureQualityText">تفاصيل واضحة تساعدك على اختيار ما يناسبك.</p></article>
+        <article class="feature-item"><span class="feature-number">02</span><span class="feature-icon" aria-hidden="true">◌</span><h3 data-i18n="featureVariety">تنوع العطور</h3><p data-i18n="featureVarietyText">روائح وماركات متعددة، لتجد ما يعبّر عنك.</p></article>
+        <article class="feature-item"><span class="feature-number">03</span><span class="feature-icon" aria-hidden="true">↗</span><h3 data-i18n="featureService">خدمة قريبة</h3><p data-i18n="featureServiceText">تواصل مباشر للإجابة عن استفساراتك.</p></article>
+        <article class="feature-item"><span class="feature-number">04</span><span class="feature-icon" aria-hidden="true">♡</span><h3 data-i18n="featureContact">بكل سهولة</h3><p data-i18n="featureContactText">تعرّف على العطر ثم اسألنا عبر WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-inner">
+        <span class="eyebrow eyebrow-light"><span class="eyebrow-line"></span><span data-i18n="contactEyebrow">نحن هنا من أجلك</span></span>
+        <h2 data-i18n="contactTitle">وجدت عطرك؟<br><em>لنتحدث عنه.</em></h2>
+        <p data-i18n="contactText">للاستفسار عن العطور أو تفاصيلها، تواصل معنا مباشرة.</p>
+        <a class="button button-gold" href="https://wa.me/212781819066?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8" target="_blank" rel="noreferrer"><span data-i18n="orderNow">اطلب الآن عبر WhatsApp</span><span aria-hidden="true">↗</span></a>
+        <div class="contact-details">
+          <a href="tel:+212781819066"><span data-i18n="phoneLabel">الهاتف</span><strong>+212 781-819066</strong></a>
+          <a href="https://www.instagram.com/zaki_parfum_2002?cnvx=eW03eGNyYmIwb3lx" target="_blank" rel="noreferrer"><span>Instagram</span><strong>@zaki_parfum_2002</strong></a>
+          <div class="contact-address"><span data-i18n="addressLabel">العنوان</span><strong data-i18n="address">الدواديات، مراكش</strong></div>
+        </div>
+        <div class="contact-orbit orbit-one"></div><div class="contact-orbit orbit-two"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand-mark footer-brand" href="#home">
+      <img class="brand-logo" src="assets/zaki-parfum-logo.png" alt="Zaki Parfum">
+    </a>
+    <p data-i18n="footerNote">عطور مختارة، وتواصل يقرّب المسافة.</p>
+    <nav class="footer-nav" aria-label="روابط سريعة">
+      <a href="products.html" data-i18n="navPerfumes">العطور</a><a href="index.html#about" data-i18n="navAbout">من نحن</a><a href="contact.html" data-i18n="navContact">اتصل بنا</a>
+    </nav>
+    <span class="copyright">© <span id="year"></span> <span data-i18n="brand">ZAKI PARFUM</span>. <span data-i18n="rights">جميع الحقوق محفوظة.</span></span>
+  </footer>
+</body>
+</html>
